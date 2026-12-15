@@ -22,12 +22,12 @@ const brand = subtitle.split(',')[0].trim();
     <video
       class="hero__bg-video"
       data-hero-bg-video
-      poster="/assets/hero/hero-band-live.webp"
+      poster="/assets/hero/hero-london-poster.webp"
       muted
       loop
       playsinline
       preload="none"
-      data-video-src="/assets/hero/hero-bg-video-small.mp4"
+      data-video-src="/assets/hero/hero-london-bg.mp4"
     ></video>
   </div>
   <div class="hero__scrim" aria-hidden="true"></div>
@@ -331,7 +331,7 @@ const brand = subtitle.split(',')[0].trim();
     // stated preference.
     bgVideo?.pause();
   } else {
-    // The background clip is a 5 MB file, so it is NOT part of the first
+    // The background clip (the London Festival show) is a 5.7 MB file, so it is NOT part of the first
     // paint: the poster (a small WebP) shows immediately and the logo is the
     // largest element on screen. The video is attached only after the page has
     // finished loading and the browser is idle, and not at all for visitors

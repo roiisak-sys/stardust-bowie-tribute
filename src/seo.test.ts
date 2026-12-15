@@ -117,7 +117,7 @@ for (const p of pages) {
 
     it('does not load the background video during the first paint', () => {
       const h = html();
-      expect(h).not.toMatch(/<source[^>]*hero-bg-video/);
+      expect(h).not.toMatch(/<source[^>]*hero-(bg-video|london-bg)/);
       expect(h).toContain('preload="none"');
     });
   });
